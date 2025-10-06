@@ -29,7 +29,7 @@
     "!Split sequence"
   ],
   "workbench.iconTheme": "material-icon-theme",
-  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontFamily": "Jetbrains Mono",
   "editor.smoothScrolling": true,
   "editor.fontSize": 14,
   "editor.lineHeight": 1.8,
@@ -111,7 +111,7 @@
   },
   "[yaml]": {
     "editor.formatOnSave": false,
-    "diffEditor.ignoreTrimWhitespace": false
+    "diffEditor.ignoreTrimWhitespace": true
   },
   "typescript.suggest.autoImports": true,
   "terminal.integrated.env.osx": {
@@ -277,5 +277,18 @@
     }
   ],
   "remote.autoForwardPortsSource": "hybrid",
-  "workbench.colorTheme": "bernadoque-theme"
+  "[dockercompose]": {
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2,
+    "editor.autoIndent": "advanced",
+    "editor.quickSuggestions": {
+      "other": true,
+      "comments": false,
+      "strings": true
+    },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+  "[github-actions-workflow]": {
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  }
 }
