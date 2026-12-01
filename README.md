@@ -16,8 +16,7 @@ settings refer to.
 - [ ] Extension list (no `extensions.json` or export)
 - [ ] Keybindings and snippets
 - [ ] Install/sync script
-- Some keys are machine- or work-specific: a Linux path in `yaml.schemas`, a Jira JQL filter (`atlascode.jira.jqlList`),
-  the Fig `FIG_NEW_SESSION` env var and Windows terminal profiles.
+- Some keys are machine-specific: the Fig `FIG_NEW_SESSION` env var and Windows terminal profiles.
 
 ## What's inside
 
