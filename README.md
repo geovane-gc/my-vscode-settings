@@ -1,21 +1,20 @@
 # my-vscode-settings
 
-My Visual Studio Code user `settings.json`, tuned for TypeScript/JavaScript, Go, Prisma and AWS CloudFormation YAML work.
+My Visual Studio Code user settings, keybindings and extension list, tuned for TypeScript/JavaScript, Go, Prisma and AWS CloudFormation YAML work.
 
 ## About
 
-This repo holds one file: the user settings I sync between machines (VS Code and, judging by some keys, Cursor). It
-is a backup and a reference, not an installer. It does not list extensions; the extensions below are the ones the
-settings refer to.
+This repo holds the user settings I sync between machines (VS Code and, judging by some keys, Cursor), my
+keybindings and the list of installed extensions. It is a backup and a reference, not an installer.
 
 ## Status
 
-**Functional but incomplete** — the file is valid and was last updated in October 2025, but it is only the settings.
+**Current** — snapshot of 2026-12-01, taken before formatting the machine.
 
-- [x] User `settings.json` (editor, terminal, formatters, icons, Git, spelling)
-- [ ] Extension list (no `extensions.json` or export)
-- [ ] Keybindings and snippets
-- [ ] Install/sync script
+- [x] User `settings.json` (editor, terminal, formatters, icons, Git, spelling, Claude Code, Kotlin)
+- [x] Extension list (`extensions.txt`, from `code --list-extensions`)
+- [x] Keybindings (`keybindings.json`); there are no user snippets
+- [ ] Install/sync script (the [`dotfiles`](https://github.com/geovane-gc/dotfiles) `Brewfile` installs the extensions)
 - Some keys are machine-specific: the Fig `FIG_NEW_SESSION` env var and Windows terminal profiles.
 
 ## What's inside
@@ -38,10 +37,14 @@ Extensions it expects: Prettier (`esbenp.prettier-vscode`), ESLint, Material Ico
 Checker, Prisma, Go, YAML (`redhat.vscode-yaml`), GitHub Copilot, Live Share, AWS Toolkit, Atlassian (`atlascode`),
 Prettier ESLint (`rvest.vs-code-prettier-eslint`).
 
+`keybindings.json` binds `Shift+Cmd+[` to a new integrated terminal.
+
 ## Usage
 
 1. In VS Code, open the Command Palette and run **Preferences: Open User Settings (JSON)**.
 2. Copy the keys you want from [`settings.json`](settings.json) into it, or replace the file. User settings live in
    `~/Library/Application Support/Code/User/settings.json` (macOS), `~/.config/Code/User/settings.json` (Linux) or
    `%APPDATA%\Code\User\settings.json` (Windows).
-3. Drop or adjust the machine-specific keys listed in Status, and install the fonts and extensions above.
+3. Copy [`keybindings.json`](keybindings.json) to the same folder.
+4. Install the extensions: `xargs -L1 code --install-extension < extensions.txt`.
+5. Drop or adjust the machine-specific keys listed in Status, and install the fonts above.
